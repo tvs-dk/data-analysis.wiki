@@ -1,0 +1,2 @@
+# Background
+A graph showing a general trend but containing noisy outliers can be "cleaned" by calculating a rolling average (e.g. over 10 points), and masking any data points that lies some percentage above or below this average.   
