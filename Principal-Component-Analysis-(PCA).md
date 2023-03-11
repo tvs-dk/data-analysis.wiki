@@ -5,6 +5,7 @@ PCA (Principal Component Analysis) is a statistical method used to explain data 
 * However, if there are 4 or more variables, we cannot plot it (unless we use PCA)
 
 Therefore PCA is used to transform a dataset with a large number of variables into a dataset with fewer variables while preserving the majority of the original information. The transformed variables, called principal components, are linear combinations of the original variables.
+![image](https://user-images.githubusercontent.com/96741106/224484997-d32ba2ee-4206-4af3-958a-5442879cf8ae.png)
 
 # Steps of PCA
 ## 1. Data preprocessing: 
